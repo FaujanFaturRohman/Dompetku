@@ -348,8 +348,6 @@
     </style>
 </head>
 
-<>
-
     <div class="dk-shell">
 
         {{-- Sidebar Kiri (hanya muncul di Tablet & Laptop) --}}
